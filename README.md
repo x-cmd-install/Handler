@@ -48,12 +48,12 @@ Total: **26,175** lines of code across **97** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 5 | 1 | 1 | 1 | 6 |
-| last60d | 2026-09-30 | 4 | 34 | 1 | 3 | 2 | 38 |
-| 90d | 2026-08-31 | 4 | 36 | 1 | 4 | 2 | 48 |
-| last180d | 2026-06-02 | 8 | 58 | 1 | 16 | 5 | 66 |
-| 360d | 2025-12-04 | 30 | 110 | 1 | 23 | 7 | 170 |
-| last720d | 2024-12-09 | 31 | 113 | 1 | 23 | 7 | 188 |
+| 30d | 2026-10-31 | 1 | 5 | 1 | 1 | 1 | 0 |
+| last60d | 2026-10-01 | 4 | 33 | 1 | 3 | 2 | 0 |
+| 90d | 2026-09-01 | 4 | 36 | 1 | 4 | 2 | 0 |
+| last180d | 2026-06-03 | 8 | 57 | 1 | 16 | 5 | 0 |
+| 360d | 2025-12-05 | 24 | 110 | 1 | 23 | 7 | 0 |
+| last720d | 2024-12-10 | 31 | 113 | 1 | 23 | 7 | 188 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for Handler lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:11:53Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:05:42Z._
