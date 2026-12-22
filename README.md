@@ -38,22 +38,22 @@ Total: **26,175** lines of code across **97** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 47 · **Forks**: 6 · **Open issues**: 30 · **Contributors**: 6
+- **Stars**: 47 · **Forks**: 6 · **Open issues**: 23 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 113 · **Open PRs**: 1 · **Closed issues**: 23 · **Open issues**: 7 · **Commits**: 188
+- **Releases**: 31 · **Merged PRs**: 113 · **Open PRs**: 1 · **Closed issues**: 23 · **Open issues**: 0 · **Commits**: 188
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 3 | 10 | 1 | 1 | 2 | 6 |
-| 90d | 2026-09-22 | 4 | 34 | 1 | 3 | 2 | 38 |
-| last180d | 2026-06-24 | 8 | 53 | 1 | 16 | 5 | 60 |
-| 360d | 2025-12-26 | 19 | 103 | 1 | 22 | 7 | 130 |
-| last720d | 2024-12-31 | 31 | 113 | 1 | 23 | 7 | 188 |
+| 30d | 2026-11-22 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 3 | 10 | 1 | 1 | 0 | 6 |
+| 90d | 2026-09-23 | 4 | 34 | 1 | 3 | 0 | 38 |
+| last180d | 2026-06-25 | 8 | 53 | 1 | 16 | 0 | 60 |
+| 360d | 2025-12-27 | 19 | 102 | 1 | 22 | 0 | 130 |
+| last720d | 2025-01-01 | 31 | 113 | 1 | 23 | 0 | 188 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for Handler lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:18:18Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:33:15Z._
